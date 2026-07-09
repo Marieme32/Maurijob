@@ -1,0 +1,44 @@
+@startuml
+left to right direction
+
+actor Candidat
+actor Recruteur
+actor Administrateur
+
+rectangle MauriJob {
+
+  usecase "S'inscrire" as UC1
+  usecase "Se connecter" as UC2
+  usecase "Rechercher un emploi" as UC3
+  usecase "Consulter les offres" as UC4
+  usecase "Postuler à une offre" as UC5
+  usecase "Gérer son profil" as UC6
+
+  usecase "Publier une offre" as UC7
+  usecase "Modifier une offre" as UC8
+  usecase "Supprimer une offre" as UC9
+  usecase "Consulter les candidatures" as UC10
+
+  usecase "Gérer les utilisateurs" as UC11
+  usecase "Gérer les offres" as UC12
+  usecase "Gérer les candidatures" as UC13
+}
+
+Candidat --> UC1
+Candidat --> UC2
+Candidat --> UC3
+Candidat --> UC4
+Candidat --> UC5
+Candidat --> UC6
+
+Recruteur --> UC2
+Recruteur --> UC7
+Recruteur --> UC8
+Recruteur --> UC9
+Recruteur --> UC10
+
+Administrateur --> UC11
+Administrateur --> UC12
+Administrateur --> UC13
+
+@enduml
